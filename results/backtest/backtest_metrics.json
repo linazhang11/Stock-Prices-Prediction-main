@@ -1,0 +1,12 @@
+{
+    "MAE": 4.272917430721341,
+    "RMSE": 5.817200198161717,
+    "R2": 0.9823167487545954,
+    "Directional Accuracy": 48.63636363636364,
+    "Total Predictions": 220,
+    "Total Strategy Return": 0.026965433661197746,
+    "Buy and Hold Return": -0.3021428861091875,
+    "Max Drawdown": -0.08358852880589439,
+    "Sharpe Ratio": 0.26909052139928386,
+    "Trade Frequency": 0.29545454545454547
+}
